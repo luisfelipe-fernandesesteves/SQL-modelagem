@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="cinema" id="5B9FFC5A-FEE3-11E0-051B-B4C339FBAE60" version="3.5">
+<createdBy>Pichau</createdBy>
+<createdTime>2026-05-17 21:10:24 UTC</createdTime>
+<ownerDesignName>cinema</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>5B9FFC5A-FEE3-11E0-051B-B4C339FBAE60</designId>
+</OSDM_Design>
